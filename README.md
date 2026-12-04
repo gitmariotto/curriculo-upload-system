@@ -1,43 +1,42 @@
-﻿# Portal de Envio de Currículos
+# Portal de Envio de Currículos
 
-Projeto desenvolvido para a atividade prática sobre **Upload/Download de Arquivos e Media Types**.
+Aplicação web desenvolvida como atividade prática de uma proposta de **aula invertida no SENAI**, com o objetivo de demonstrar na prática os conceitos de upload e download de arquivos e Media Types (MIME Types).
 
-O sistema simula um portal simples de recrutamento, onde o usuário pode enviar seu currículo e baixar um comprovante de envio em PDF.
+A atividade simulou um cenário de recrutamento empresarial, no qual candidatos podem enviar seus currículos e obter um comprovante de envio em PDF.
 
----
+## Sobre a atividade
 
-## Tecnologias utilizadas
+A proposta consistiu em apresentar e explicar os conceitos de upload, download e identificação de tipos de arquivos. Após a exposição do conteúdo, foi desenvolvida uma atividade prática para demonstrar sua aplicação em um cenário próximo ao ambiente profissional.
 
-- HTML
-- CSS
-- JavaScript
-
----
+Para isso, desenvolvemos este portal de recrutamento como exemplo de aplicação dos conceitos apresentados à turma.
 
 ## Funcionalidades
 
-- Cadastro básico de usuário
-- Upload de currículo
-- Validação de arquivos
-- Exibição das informações do arquivo enviado
-- Download de comprovante em PDF
-
----
+- **Cadastro de usuário:** preenchimento de informações básicas do candidato.
+- **Upload de currículo:** envio de arquivos para simular um processo seletivo.
+- **Validação de arquivos:** verificação dos formatos permitidos.
+- **Informações do arquivo:** exibição do nome, MIME Type e tamanho do documento enviado.
+- **Download de comprovante:** geração e download de um comprovante de envio em PDF.
 
 ## Tipos de arquivos permitidos
 
-- PDF
-- DOCX
+- PDF (`application/pdf`)
+- DOCX (`application/vnd.openxmlformats-officedocument.wordprocessingml.document`)
 
----
+## Tecnologias utilizadas
 
-## Informações exibidas após o envio
+- HTML5
+- CSS3
+- JavaScript
 
-- Nome do arquivo
-- Tipo do arquivo (MIME Type)
-- Tamanho do arquivo
+## Objetivos de aprendizagem
 
----
+- Compreender os conceitos de upload e download de arquivos.
+- Identificar e interpretar Media Types (MIME Types).
+- Implementar validações de formatos de arquivos.
+- Trabalhar com manipulação de arquivos utilizando JavaScript.
+- Aplicar conceitos técnicos em uma situação simulada do ambiente profissional.
 
-## Desenvolvido para fins educacionais
-Projeto criado como atividade prática no SENAI.
+## Contexto acadêmico
+
+Projeto desenvolvido no **SENAI**, como parte de uma atividade colaborativa de aula invertida, na qual os integrantes da equipe assumiram o papel de instrutores, apresentando o conteúdo e conduzindo uma atividade prática para a turma.
